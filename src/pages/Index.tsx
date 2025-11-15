@@ -11,7 +11,7 @@ const Index = () => {
         </h1>
 
         {/* Cassette Tape */}
-        <CassetteTape label="FOR YOU" />
+        <CassetteTape label="FOR YOU" theme="rainbow" />
 
         {/* Form */}
         <MixtapeForm />
