@@ -14,7 +14,71 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      mixtape_tracks: {
+        Row: {
+          created_at: string | null
+          id: string
+          mixtape_id: string
+          track_order: number
+          video_thumbnail: string | null
+          video_title: string | null
+          youtube_url: string
+        }
+        Insert: {
+          created_at?: string | null
+          id?: string
+          mixtape_id: string
+          track_order: number
+          video_thumbnail?: string | null
+          video_title?: string | null
+          youtube_url: string
+        }
+        Update: {
+          created_at?: string | null
+          id?: string
+          mixtape_id?: string
+          track_order?: number
+          video_thumbnail?: string | null
+          video_title?: string | null
+          youtube_url?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "mixtape_tracks_mixtape_id_fkey"
+            columns: ["mixtape_id"]
+            isOneToOne: false
+            referencedRelation: "mixtapes"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      mixtapes: {
+        Row: {
+          cassette_label: string | null
+          cassette_theme: string | null
+          created_at: string | null
+          id: string
+          recipient_name: string | null
+          share_code: string
+        }
+        Insert: {
+          cassette_label?: string | null
+          cassette_theme?: string | null
+          created_at?: string | null
+          id?: string
+          recipient_name?: string | null
+          share_code?: string
+        }
+        Update: {
+          cassette_label?: string | null
+          cassette_theme?: string | null
+          created_at?: string | null
+          id?: string
+          recipient_name?: string | null
+          share_code?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
