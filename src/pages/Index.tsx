@@ -18,7 +18,7 @@ const Index = () => {
 
         {/* Footer */}
         <footer className="mt-16 text-center text-sm text-muted-foreground">
-          <p>© 2025 MENTRU MIXTAPES · ALL RIGHTS RESERVED</p>
+          <p>© 2025 MOHAMMAD HADI MIXTAPES · ALL RIGHTS RESERVED</p>
         </footer>
       </div>
     </div>
